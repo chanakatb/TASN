@@ -76,6 +76,9 @@ where $E_c(t)$ is the concept energy profile measured during temporal analysis.
 - `top_percent=20.0`: Spectral pool size
 
 ## Citation
+
+If you find this work useful in your research, please consider citing our paper:
+
 ```bibtex
 @article{bandara2026not,
   title={Not All Steps Matter: Temporally Adaptive Spectral Control for Concept Removal in Diffusion Models},
