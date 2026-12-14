@@ -77,11 +77,11 @@ where $E_c(t)$ is the concept energy profile measured during temporal analysis.
 
 ## Citation
 ```bibtex
-@inproceedings{tasn2027,
+@article{bandara2026not,
   title={Not All Steps Matter: Temporally Adaptive Spectral Control for Concept Removal in Diffusion Models},
-  author={Anonymous},
-  booktitle={AAAI},
-  year={2027}
+  author={Bandara, Chanaka Thushitha and Kumari, Lakmali Nadeesha and Cheung, Sen-Ching Samson},
+  journal={arXiv preprint arXiv:2611.18678},
+  year={2026}
 }
 ```
 
